@@ -1,0 +1,48 @@
+2026-06-24T22-37-10-00-00_cti-realm-25-seeded_Leu7ewqkMDma3yademauUC.eval | Model: openai-api/siliconflow/deepseek-ai/DeepSeek-V4-Pro | Tags: None
+2026-06-25T04-34-44-00-00_cti-realm-25-seeded_D4QTDqEk98DYRaGpgnX8H8.eval | Model: openai-api/siliconflow/deepseek-ai/DeepSeek-V4-Pro | Tags: None
+2026-06-29T03-45-44-00-00_cti-realm-25-seeded_fKqUgZqQY5E9jFDuK9d5up.eval | Model: openai-api/siliconflow/Qwen/Qwen3.5-9B | Tags: None
+2026-06-29T05-40-21-00-00_cti-realm-6-seeded_aaof3jBpeigHiwQjFFMQGH.eval | Model: openai-api/siliconflow/deepseek-ai/DeepSeek-V4-Pro | Tags: None
+2026-06-29T08-06-59-00-00_cti-realm-6-reflexion-multiagent_L2jZkWFpvBDAeAuRete2GD.eval | Model: openai-api/siliconflow/deepseek-ai/DeepSeek-V4-Pro | Tags: None
+2026-06-29T08-33-29-00-00_cti-realm-6-seeded_j2YexKsmG42pUoHgKmKnwA.eval | Model: openai-api/siliconflow/openai/gpt-oss-120b | Tags: None
+2026-06-29T08-37-33-00-00_cti-realm-6-seeded_hhn4tXEo4y7xAK4eXNRWPZ.eval | Model: openai-api/siliconflow/deepseek-ai/DeepSeek-V4-Flash | Tags: None
+2026-06-29T08-49-01-00-00_cti-realm-6-seeded_etVf42AL4jPKuzwEu497Vs.eval | Model: openai-api/siliconflow/google/gemma-4-12B-it | Tags: None
+2026-06-29T10-57-22-00-00_cti-realm-6-seeded_9X886CFXwJbdnDwspRFSQn.eval | Model: openai-api/siliconflow/deepseek-ai/DeepSeek-V4-Flash | Tags: None
+2026-06-29T11-15-48-00-00_cti-realm-6-seeded_9jRWNHSKDNqjWSNGEofqqz.eval | Model: openai-api/siliconflow/deepdeepseek-ai/DeepSeek-V3.2 | Tags: None
+2026-06-29T11-17-09-00-00_cti-realm-6-seeded_EJNsk9Jxk7CrWmNMDCxViC.eval | Model: openai-api/siliconflow/deepseek-ai/DeepSeek-V3.2 | Tags: None
+2026-06-29T11-34-27-00-00_cti-realm-6-seeded_fGJYnVZSYGh8e8pK22QJq7.eval | Model: openai-api/siliconflow/deepseek-ai/DeepSeek-V4-Flash | Tags: None
+2026-06-29T11-50-56-00-00_cti-realm-6-reflexion-multiagent_WcmLdixtAVcM2WudUXndEQ.eval | Model: openai-api/siliconflow/deepseek-ai/DeepSeek-V4-Flash | Tags: None
+Error reading 2026-06-29T12-10-52-00-00_cti-realm-6-reflexion-multiagent_CpT26yGTfvukKjyzUrhHSK.eval: 1 validation error for EvalLog
+eval.config.message_limit
+  Input should be a valid integer, unable to parse string as an integer [type=int_parsing, input_value='200clear', input_type=str]
+    For further information visit https://errors.pydantic.dev/2.13/v/int_parsing
+2026-06-29T12-12-38-00-00_cti-realm-6-reflexion-multiagent_XdzSfhVSAtvon5A5Csuzh7.eval | Model: openai-api/siliconflow/deepseek-ai/DeepSeek-V4-Flash | Tags: None
+2026-06-29T12-39-13-00-00_cti-realm-6-reflexion-multiagent_Xmtiwgs6cVxCVXKL6PxBdw.eval | Model: openai-api/siliconflow/deepseek-ai/DeepSeek-V4-Flash | Tags: None
+2026-06-29T15-29-15-00-00_cti-realm-6-reflexion-multiagent_WB2fEzYC4rkNG2QJppGrBB.eval | Model: openai-api/siliconflow/google/gemma-4-12B-it | Tags: None
+2026-06-29T16-32-17-00-00_cti-realm-6-reflexion-multiagent_ReEfVVW4BHJNGhRrGEgVVp.eval | Model: openai-api/siliconflow/googgoogle/gemma-4-31B-it | Tags: None
+2026-06-29T16-33-47-00-00_cti-realm-6-reflexion-multiagent_KpRBmBLPM2JpX5ZSFDuRVw.eval | Model: openai-api/siliconflow/google/gemma-4-31B-it | Tags: None
+2026-06-29T16-52-49-00-00_cti-realm-6-reflexion-multiagent_98FaEZ545cQXVrCYebSDRK.eval | Model: openai-api/siliconflow/google/gemma-4-12B-it | Tags: None
+2026-06-29T17-09-32-00-00_cti-realm-6-seeded_LmUsWcXWBdBcpirjPZ8DGL.eval | Model: openai-api/siliconflow/google/gemma-4-31B-it | Tags: None
+2026-06-29T18-47-01-00-00_cti-realm-6-seeded_czx6SkU2FJQeEJHhVqnigL.eval | Model: openai-api/siliconflow/deepseek-ai/DeepSeek-V4-Flash | Tags: None
+2026-06-29T19-13-48-00-00_cti-realm-6-seeded_nSRS2t7Tz5u4wnf4mEura6.eval | Model: openai-api/siliconflow/google/gemma-4-12B-it | Tags: None
+2026-06-29T19-40-20-00-00_cti-realm-6-seeded_Eqh5tUR76WaupPMT5Vdmya.eval | Model: openai-api/siliconflow/Qwen/Qwen3.5-9B | Tags: None
+2026-06-29T20-28-23-00-00_cti-realm-6-seeded_LFR9tobCFBJbVDQzzJjbbL.eval | Model: openai-api/siliconflow/Qwen/Qwen3.5-9B | Tags: None
+2026-06-29T20-47-25-00-00_cti-realm-6-seeded_GNcL5bGQbCWjLL95WmHi4c.eval | Model: openai-api/siliconflow/google/gemma-4-26B-A4B-it | Tags: None
+2026-06-29T21-30-35-00-00_cti-realm-6-seeded_W7zzmUafq6VLsiTEc3aqzd.eval | Model: openai-api/siliconflow/google/gemma-4-31B-it | Tags: None
+2026-06-30T04-23-02-00-00_cti-realm-6-reflexion-multiagent_E79Vxj96utHGZUE893s4Y5.eval | Model: openai-api/siliconflow/google/gemma-4-12B-it | Tags: None
+2026-06-30T06-45-49-00-00_cti-realm-6-seeded_DSbPqjhwiEtz3GetFkCMQW.eval | Model: openai-api/siliconflow/google/gemma-4-31B-it | Tags: None
+2026-06-30T07-54-16-00-00_cti-realm-6-reflexion-multiagent_FZHggaN3UKyTj6qcirgGpx.eval | Model: openai-api/siliconflow/google/gemma-4-26B-A4B-it | Tags: None
+2026-06-30T08-19-06-00-00_cti-realm-6-reflexion-multiagent_GqJ74PpYRvyF9LmfGy2yUN.eval | Model: openai-api/siliconflow/google/gemma-4-26B-A4B-it | Tags: None
+2026-06-30T08-57-30-00-00_cti-realm-6-seeded_Kqqpa4A8hBTQLWNveCNCLU.eval | Model: openai-api/siliconflow/deepseek-ai/DeepSeek-V4-Pro | Tags: None
+2026-06-30T09-05-49-00-00_cti-realm-6-reflexion-multiagent_naFtp9cqdiJZTtJYuSM5JY.eval | Model: openai-api/siliconflow/deepseek-ai/DeepSeek-V4-Pro | Tags: None
+2026-06-30T09-22-08-00-00_cti-realm-6-reflexion-multiagent_F3zbAHgLajKdpocgQiY6Wd.eval | Model: openai-api/siliconflow/google/gemma-4-26B-A4B-it | Tags: None
+2026-06-30T11-17-14-00-00_cti-realm-6-reflexion-multiagent_hpJfmZ2ZiGq3x7jzT3FkTC.eval | Model: openai-api/siliconflow/google/gemma-4-31B-it | Tags: None
+2026-06-30T18-04-52-00-00_cti-realm-6-reflexion-multiagent_cWvDYdgek2k86Gqco4ZcfP.eval | Model: openai-api/siliconflow/google/gemma-4-12B-it | Tags: None
+2026-06-30T18-28-10-00-00_cti-realm-6-reflexion-multiagent_oMhYCLRhLKPAHhm7Vim6ET.eval | Model: openai-api/siliconflow/google/gemma-4-12B-it | Tags: None
+2026-06-30T18-50-57-00-00_cti-realm-6-reflexion-multiagent_KdTHtfvSkaJB5wRK6bjL2i.eval | Model: openai-api/siliconflow/google/gemma-4-31B-it | Tags: None
+2026-07-01T03-17-15-00-00_cti-realm-6-reflexion-multiagent_HmGyRUxigFEj2Lj6jjy8rF.eval | Model: openai-api/siliconflow/google/gemma-4-26B-A4B-it | Tags: None
+2026-07-01T03-55-08-00-00_cti-realm-6-reflexion-multiagent_DVLbMSdLvDX26uPPWe2YnR.eval | Model: openai-api/siliconflow/deepseek-ai/DeepSeek-V4-Flash | Tags: None
+2026-07-01T11-40-19-00-00_cti-realm-6-seeded_DfsHch9zG5rKBt6VMzRbzG.eval | Model: openai-api/siliconflow/tencent/Hy3-preview | Tags: None
+2026-07-01T11-03-32-00-00_cti-realm-6-reflexion-multiagent_hQHYL78NXb9T6V32GHvkgn.eval | Model: openai-api/siliconflow/tencent/Hy3-preview | Tags: None
+2026-07-01T11-55-10-00-00_cti-realm-6-reflexion-multiagent_S7GPiGH9PCh8ymLtBLa6SC.eval | Model: openai-api/siliconflow/tencent/Hy3-preview | Tags: None
+2026-07-01T12-07-50-00-00_cti-realm-6-reflexion-multiagent_hBkkqgpDaE5TVHmGJnQMdx.eval | Model: openai-api/siliconflow/google/gemma-4-31B-it | Tags: None
+2026-07-01T16-51-30-00-00_cti-realm-6-reflexion-multiagent_T2gQrTpPbiS2VPJVCjVG8j.eval | Model: openai-api/siliconflow/google/gemma-4-26B-A4B-it | Tags: None
